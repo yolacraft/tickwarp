@@ -1,0 +1,15 @@
+v1	named	intermediary
+FIELD	de/yolacraft/tickwarp/mixin/CmdManagerMixin	Lcom/mojang/brigadier/CommandDispatcher;	dispatcher	field_9832
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	Z	running	field_4544
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	J	timeReference	field_4571
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	Lorg/apache/logging/log4j/Logger;	LOGGER	field_4546
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	Lnet/minecraft/util/profiler/Profiler;	profiler	field_16258
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	J	field_19248	field_19248
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	Z	loading	field_4547
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	J	lastTimeReference	field_4557
+FIELD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	Z	waitingForNextTick	field_19249
+METHOD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	(Ljava/util/function/BooleanSupplier;)V	tick	method_3748
+METHOD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	()Z	shouldKeepTicking	method_3866
+METHOD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	()V	method_16208	method_16208
+METHOD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	(Lnet/minecraft/util/TickDurationMonitor;)V	startMonitor	method_24487
+METHOD	de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin	()Ljava/lang/Iterable;	getWorlds	method_3738

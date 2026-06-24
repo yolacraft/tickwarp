@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "de.yolacraft.tickwarp.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "CmdManagerMixin",
+    "MinecraftServerWarpMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

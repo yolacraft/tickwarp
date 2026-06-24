@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel target="17" />
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_STRING" value="-AoutRefMapFile=D:\IdeaProjects\warp\tickwarp\build\classes\java\main\tickwarp-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=D:\IdeaProjects\warp\tickwarp\build\loom-cache\mixin-map-net.fabricmc.yarn.1_16_1.1.16.1+build.21-v2.main.tiny -AinMapFileNamedIntermediary=C:\Users\minec\.gradle\caches\fabric-loom\1.16.1\net.fabricmc.yarn.1_16_1.1.16.1+build.21-v2\mappings.tiny" />
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="tickwarp.test" options="-AoutRefMapFile=D:\IdeaProjects\warp\tickwarp\build\classes\java\test\test-tickwarp-refmap.json -AdefaultObfuscationEnv=named:intermediary -Aquiet=true -AoutMapFileNamedIntermediary=D:\IdeaProjects\warp\tickwarp\build\loom-cache\mixin-map-net.fabricmc.yarn.1_16_1.1.16.1+build.21-v2.test.tiny -AinMapFileNamedIntermediary=C:\Users\minec\.gradle\caches\fabric-loom\1.16.1\net.fabricmc.yarn.1_16_1.1.16.1+build.21-v2\mappings.tiny" />
+    </option>
+  </component>
+</project>

@@ -1,0 +1,24 @@
+{
+  "mappings": {
+    "de/yolacraft/tickwarp/mixin/CmdManagerMixin": {
+      "<init>": "Lnet/minecraft/class_2170;<init>(Lnet/minecraft/class_2170$class_5364;)V"
+    },
+    "de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin": {
+      "Lnet/minecraft/server/MinecraftServer;running:Z": "Lnet/minecraft/server/MinecraftServer;field_4544:Z",
+      "Lnet/minecraft/server/MinecraftServer;setFavicon(Lnet/minecraft/server/ServerMetadata;)V": "Lnet/minecraft/server/MinecraftServer;method_3791(Lnet/minecraft/class_2926;)V",
+      "runServer": "Lnet/minecraft/server/MinecraftServer;method_29741()V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "de/yolacraft/tickwarp/mixin/CmdManagerMixin": {
+        "<init>": "Lnet/minecraft/class_2170;<init>(Lnet/minecraft/class_2170$class_5364;)V"
+      },
+      "de/yolacraft/tickwarp/mixin/MinecraftServerWarpMixin": {
+        "Lnet/minecraft/server/MinecraftServer;running:Z": "Lnet/minecraft/server/MinecraftServer;field_4544:Z",
+        "Lnet/minecraft/server/MinecraftServer;setFavicon(Lnet/minecraft/server/ServerMetadata;)V": "Lnet/minecraft/server/MinecraftServer;method_3791(Lnet/minecraft/class_2926;)V",
+        "runServer": "Lnet/minecraft/server/MinecraftServer;method_29741()V"
+      }
+    }
+  }
+}

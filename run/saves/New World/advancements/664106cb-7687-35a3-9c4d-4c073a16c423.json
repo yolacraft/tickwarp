@@ -1,0 +1,10 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:beach": "2026-06-24 20:30:30 +0200",
+      "minecraft:plains": "2026-06-24 20:30:23 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 2567
+}

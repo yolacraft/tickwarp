@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "tickwarp",
+  "version": "${version}",
+  "name": "tickwarp",
+  "description": "Standalone tick warp command without fabric API",
+  "authors": [],
+  "contact": {
+    "repo": "https://github.com/yolacraft/tickwarp"
+  },
+  "license": "MIT",
+  "icon": "assets/tickwarp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.yolacraft.tickwarp.client.TickwarpClient"
+    ],
+    "main": [
+      "de.yolacraft.tickwarp.Tickwarp"
+    ]
+  },
+  "mixins": [
+    "tickwarp.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}
